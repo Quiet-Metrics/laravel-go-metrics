@@ -3,6 +3,11 @@
 All notable changes to `github.com/Quiet-Metrics/laravel-go-metrics` are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning: [SemVer](https://semver.org).
 
+## [Unreleased]
+
+### Added
+- **A security policy** ([SECURITY.md](SECURITY.md)): how to report a flaw privately.
+
 ## [0.1.0] - 2026-12-28
 
 First release, for the Laravel Go beta. Tested with `go.laravel.com` v0.7.0 and Go 1.27.

@@ -173,6 +173,10 @@ go test -race ./...
 
 La suite fait tourner une vraie application Laravel Go face à un point de collecte local, et rejoue les valeurs calculées par le [client PHP](https://github.com/Quiet-Metrics/php-metrics) (`testdata/contract.json`).
 
+## Sécurité
+
+Une faille à signaler ? En privé, comme l'explique [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 MIT. Un produit [QuietSystems](https://quietsystems.dev) pour [Quiet Metrics](https://quietmetrics.dev).
